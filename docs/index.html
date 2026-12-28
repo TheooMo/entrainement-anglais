@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bilan Diagnostic d'Anglais &amp; Espace d'Entraînement</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <nav class="quick-nav" aria-label="Navigation rapide">
+        <a class="nav-link" href="#bilan">📊 Bilan</a>
+        <a class="nav-link" href="#programme">🗓️ Programme</a>
+        <a class="nav-link" href="#studio">🎯 S'entraîner</a>
+        <a class="nav-link" href="#qcm-global">🎲 QCM Global</a>
+        <a class="nav-link" href="#export-suivi">📤 Suivi &amp; Retest</a>
+        <a class="nav-link" href="#ressources">🌐 Sites utiles</a>
+      </nav>
+      <button class="btn btn-print" onclick="window.print()">🖨️ Imprimer / PDF</button>
+    </div>
+
+    <section class="hero" id="bilan">
+      <div class="hero-top">
+        <h1>Bilan Diagnostic &amp; Entraînement d'Anglais</h1>
+        <div class="meta-pills">
+          <span class="pill">📅 27/12/2026</span>
+          <span class="pill">💼 Objectif : Travail</span>
+        </div>
+      </div>
+      <p>
+        Score de départ : <strong>7/18 (39 %)</strong> — Niveau estimé <strong>A2 (Élémentaire)</strong> avec de bonnes bases <strong>B1</strong> en grammaire et lecture.
+        Entraîne-toi 20 minutes par jour directement ici, exporte ton historique quand tu veux, et <strong>repasse le test diagnostic de base</strong> dès que tu te sens prête à battre ton score !
+      </p>
+    </section>
+
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Score Initial</div>
+        <div class="kpi-value">7 / 18</div>
+        <div class="kpi-sub">39 % (27/12/2026)</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Meilleur Retest</div>
+        <div class="kpi-value" id="kpi-best-retake">—</div>
+        <div class="kpi-sub" id="kpi-best-retake-sub">Pas encore repassé</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Point fort</div>
+        <div class="kpi-value">Lecture</div>
+        <div class="kpi-sub">Compréhension 2 / 3</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Priorité n°1</div>
+        <div class="kpi-value">Vocabulaire</div>
+        <div class="kpi-sub">1 / 5 &amp; Syntaxe 1 / 4</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>📊 Scores initiaux par catégorie</h2>
+      <div class="cat-list">
+        <div>
+          <div class="cat-row-top"><span>Compréhension écrite</span><span>2 / 3 (67 %)</span></div>
+          <div class="bar-bg"><div class="bar-fill" style="width: 67%; background: #16a34a;"></div></div>
+        </div>
+        <div>
+          <div class="cat-row-top"><span>Grammaire &amp; Temps verbaux</span><span>3 / 6 (50 %)</span></div>
+          <div class="bar-bg"><div class="bar-fill" style="width: 50%; background: #2563eb;"></div></div>
+        </div>
+        <div>
+          <div class="cat-row-top"><span>Syntaxe &amp; Prépositions</span><span>1 / 4 (25 %)</span></div>
+          <div class="bar-bg"><div class="bar-fill" style="width: 25%; background: #d97706;"></div></div>
+        </div>
+        <div>
+          <div class="cat-row-top"><span>Vocabulaire, Faux amis &amp; Phrasal Verbs</span><span>1 / 5 (20 %)</span></div>
+          <div class="bar-bg"><div class="bar-fill" style="width: 20%; background: #dc2626;"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div class="card">
+        <h2>✅ Points forts</h2>
+        <ul class="box-list strengths">
+          <li>
+            <strong>Compréhension d'un email pro (2/3)</strong>
+            Repérage efficace des infos factuelles (cause d'un retard, règles de télétravail) sur un texte B1.
+          </li>
+          <li>
+            <strong>Bases grammaticales intermédiaires</strong>
+            Bonne maîtrise du <em>Past Simple</em> (<code>saw</code>), du <em>Present Perfect</em> avec <em>since</em> (<code>have worked</code>) et du conditionnel (<code>If I had...</code>).
+          </li>
+          <li>
+            <strong>Prépositions de temps essentielles</strong>
+            Bon réflexe sur <code>on</code> (jour) et <code>at</code> (heure) pour planifier des réunions.
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>🎯 Axes prioritaires (Travail)</h2>
+        <ul class="box-list weaknesses">
+          <li>
+            <strong>Gérondifs (<code>V-ing</code>) &amp; syntaxe d'email</strong>
+            Automatiser <code>looking forward to seeing</code>, <code>suggested taking</code> et <code>despite being</code> (jamais <em>despite of</em>).
+          </li>
+          <li>
+            <strong>Faux amis, collocations &amp; <em>phrasal verbs</em></strong>
+            Clarifier <code>currently</code> vs <code>actually</code>, <code>do a favor</code> vs <code>make</code>, et <code>put off</code> (reporter).
+          </li>
+          <li>
+            <strong>Nuances de temps &amp; échéances</strong>
+            Distinguer habitude (<code>goes</code>) vs action en cours (<code>is going</code>), et bien lire les <em>deadlines</em> (<code>no later than</code> = au plus tard).
+          </li>
+        </ul>
+        <div class="note">
+          <strong>À laisser de côté pour l'instant :</strong> les notions avancées C1 (<code>Not only did she...</code>, <code>convoluted</code>) ne sont pas prioritaires.
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="programme">
+      <h2>🗓️ Programme de la semaine (20 min / jour)</h2>
+      <p class="section-intro">
+        Clique sur <strong>« ▶ Travailler »</strong> pour ouvrir immédiatement la séance interactive correspondante.
+      </p>
+      <table class="responsive-table">
+        <thead>
+          <tr>
+            <th class="check-cell">Fait</th>
+            <th>Jour</th>
+            <th>Thème ciblé</th>
+            <th>Contenu de la séance (20 min)</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="check-cell" data-label="Fait"><input type="checkbox" id="day-lun" onchange="saveChecks()" aria-label="Lundi" /></td>
+            <td data-label="Jour"><strong>Lundi</strong></td>
+            <td data-label="Thème">Grammaire de base</td>
+            <td class="full-mobile" data-label="Séance">Fiche <em>Present Simple/Continuous &amp; Past Perfect</em> + quiz + 5 phrases liées au travail.</td>
+            <td data-label="Action"><button class="btn btn-primary btn-sm" onclick="openDay('lundi', true)">▶ Travailler</button></td>
+          </tr>
+          <tr>
+            <td class="check-cell" data-label="Fait"><input type="checkbox" id="day-mar" onchange="saveChecks()" aria-label="Mardi" /></td>
+            <td data-label="Jour"><strong>Mardi</strong></td>
+            <td data-label="Thème">Vocabulaire pro</td>
+            <td class="full-mobile" data-label="Séance">10 flashcards interactives (faux amis, <em>make/do</em>, <em>deadlines</em>) + mini-quiz d'ancrage.</td>
+            <td data-label="Action"><button class="btn btn-primary btn-sm" onclick="openDay('mardi', true)">▶ Travailler</button></td>
+          </tr>
+          <tr>
+            <td class="check-cell" data-label="Fait"><input type="checkbox" id="day-mer" onchange="saveChecks()" aria-label="Mercredi" /></td>
+            <td data-label="Jour"><strong>Mercredi</strong></td>
+            <td data-label="Thème">Emails &amp; Syntaxe</td>
+            <td class="full-mobile" data-label="Séance">Règles <code>V-ing</code> &amp; <code>despite</code> + quiz + atelier de rédaction d'email pro corrigé.</td>
+            <td data-label="Action"><button class="btn btn-primary btn-sm" onclick="openDay('mercredi', true)">▶ Travailler</button></td>
+          </tr>
+          <tr>
+            <td class="check-cell" data-label="Fait"><input type="checkbox" id="day-jeu" onchange="saveChecks()" aria-label="Jeudi" /></td>
+            <td data-label="Jour"><strong>Jeudi</strong></td>
+            <td data-label="Thème">Phrasal verbs &amp; Écoute</td>
+            <td class="full-mobile" data-label="Séance">Audio intégré &amp; <em>shadowing</em> phrase par phrase + quiz sur 5 <em>phrasal verbs</em> de bureau.</td>
+            <td data-label="Action"><button class="btn btn-primary btn-sm" onclick="openDay('jeudi', true)">▶ Travailler</button></td>
+          </tr>
+          <tr>
+            <td class="check-cell" data-label="Fait"><input type="checkbox" id="day-ven" onchange="saveChecks()" aria-label="Vendredi" /></td>
+            <td data-label="Jour"><strong>Vendredi</strong></td>
+            <td data-label="Thème">Pratique active</td>
+            <td class="full-mobile" data-label="Séance">Simulation de mini-réunion en anglais + révision rapide des flashcards « À revoir ».</td>
+            <td data-label="Action"><button class="btn btn-primary btn-sm" onclick="openDay('vendredi', true)">▶ Travailler</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" id="studio">
+      <div class="studio-header">
+        <div>
+          <h2 style="margin-bottom:4px;">🎯 Espace d'entraînement du programme</h2>
+          <p class="section-intro" style="margin:0;">Choisis ta séance du jour et lance le minuteur de 20 minutes.</p>
+        </div>
+        <div class="timer-box" aria-label="Minuteur de séance 20 minutes">
+          <span>⏱️</span>
+          <span class="timer-display" id="timer-display">20:00</span>
+          <button class="timer-btn" id="timer-toggle" onclick="toggleTimer()">Start</button>
+          <button class="timer-btn" onclick="resetTimer()">Reset</button>
+        </div>
+      </div>
+
+      <div class="day-tabs" role="tablist">
+        <button class="day-tab active" data-day="lundi" onclick="openDay('lundi', false)">Lundi <small>Grammaire</small></button>
+        <button class="day-tab" data-day="mardi" onclick="openDay('mardi', false)">Mardi <small>Vocabulaire</small></button>
+        <button class="day-tab" data-day="mercredi" onclick="openDay('mercredi', false)">Mercredi <small>Emails &amp; Syntaxe</small></button>
+        <button class="day-tab" data-day="jeudi" onclick="openDay('jeudi', false)">Jeudi <small>Écoute &amp; Phrasal</small></button>
+        <button class="day-tab" data-day="vendredi" onclick="openDay('vendredi', false)">Vendredi <small>Mise en situation</small></button>
+      </div>
+
+      <div id="panel-lundi" class="day-panel active">
+        <div class="lesson-card">
+          <span class="step-badge">Étape 1 · 5 min — Mémo Express</span>
+          <h3>Present Simple vs Present Continuous &amp; Past Perfect</h3>
+          <div class="lesson-grid">
+            <div class="rule-pill">
+              <strong>Present Simple (Habitude / Routine)</strong>
+              Avec <em>every day, usually, on Mondays</em>.<br />
+              Ex : <code>She goes to work by train.</code>
+            </div>
+            <div class="rule-pill">
+              <strong>Present Continuous (En ce moment)</strong>
+              Avec <em>right now, currently, this week</em>.<br />
+              Ex : <code>I am working on the budget.</code>
+            </div>
+            <div class="rule-pill">
+              <strong>Past Perfect (Passé avant le passé)</strong>
+              <code>had + participe passé</code> pour l'action la plus ancienne.<br />
+              Ex : <code>When I arrived, the meeting had started.</code>
+            </div>
+          </div>
+        </div>
+
+        <div class="sub-block">
+          <span class="step-badge">Étape 2 · 7 min — Quiz d'application</span>
+          <div id="quiz-lundi"></div>
+          <div class="exo-footer">
+            <span class="exo-score" id="score-lundi">Score : 0 / 5</span>
+            <button class="btn btn-sm" onclick="renderQuiz('lundi')">🔄 Recommencer</button>
+          </div>
+        </div>
+
+        <div class="sub-block">
+          <span class="step-badge">Étape 3 · 8 min — Tes 5 phrases liées à ton travail</span>
+          <div class="guided-inputs">
+            <div class="guided-row">
+              <label for="lun-s1">1. Une tâche que tu fais chaque matin ou chaque semaine (Present Simple) :</label>
+              <input type="text" id="lun-s1" placeholder="Ex: Every morning, I check my emails and..." oninput="saveNotes()" />
+            </div>
+            <div class="guided-row">
+              <label for="lun-s2">2. Une réunion ou habitude d'équipe (Present Simple) :</label>
+              <input type="text" id="lun-s2" placeholder="Ex: My team usually meets on..." oninput="saveNotes()" />
+            </div>
+            <div class="guided-row">
+              <label for="lun-s3">3. Un projet sur lequel tu travailles en ce moment (Present Continuous) :</label>
+              <input type="text" id="lun-s3" placeholder="Ex: This week, I am currently working on..." oninput="saveNotes()" />
+            </div>
+            <div class="guided-row">
+              <label for="lun-s4">4. Une chose que tu es en train d'apprendre ou d'améliorer (Present Continuous) :</label>
+              <input type="text" id="lun-s4" placeholder="Ex: Right now, I am improving my..." oninput="saveNotes()" />
+            </div>
+            <div class="guided-row">
+              <label for="lun-s5">5. Une action déjà finie avant un moment passé (Past Perfect : had + V3) :</label>
+              <input type="text" id="lun-s5" placeholder="Ex: By the time my manager called, I had already sent..." oninput="saveNotes()" />
+            </div>
+          </div>
+          <span class="save-hint">💾 Sauvegarde automatique activée (inclus dans l'export)</span>
+        </div>
+
+        <div class="day-complete-bar">
+          <span style="font-size:0.9rem; color:var(--muted);">Séance du lundi terminée ?</span>
+          <button class="btn btn-success" onclick="completeDay('day-lun', this)">✅ Valider le Lundi</button>
+        </div>
+      </div>
+
+      <div id="panel-mardi" class="day-panel">
+        <div class="sub-block">
+          <span class="step-badge">Étape 1 · 12 min — 10 Flashcards Pro Interactives</span>
+          <p class="section-intro" style="margin-bottom:14px;">
+            Clique sur la carte pour voir la traduction et un exemple pro. Les cartes « 🔁 À revoir » seront automatiquement reprises le vendredi.
+          </p>
+          <div class="flashcard-wrap">
+            <div class="flashcard" id="flashcard-box" onclick="flipCard()">
+              <div class="fc-side-tag" id="fc-side-tag">RECTO · CLIQUE POUR RETOURNER</div>
+              <div class="fc-main" id="fc-main"></div>
+              <div class="fc-example" id="fc-example"></div>
+            </div>
+            <div class="fc-controls">
+              <button class="btn btn-sm" onclick="prevCard()">← Précédente</button>
+              <button class="btn btn-sm" style="background:var(--warning-bg); border-color:var(--warning); color:var(--warning);" onclick="markCard('review')">🔁 À revoir</button>
+              <button class="btn btn-sm" style="background:var(--success-bg); border-color:var(--success); color:var(--success);" onclick="markCard('known')">✅ Je connais</button>
+              <button class="btn btn-sm" onclick="nextCard()">Suivante →</button>
+            </div>
+            <div class="fc-stats" id="fc-stats"></div>
+          </div>
+        </div>
+
+        <div class="sub-block">
+          <span class="step-badge">Étape 2 · 8 min — Quiz Faux amis, Make/Do &amp; Deadlines</span>
+          <div id="quiz-mardi"></div>
+          <div class="exo-footer">
+            <span class="exo-score" id="score-mardi">Score : 0 / 5</span>
+            <button class="btn btn-sm" onclick="renderQuiz('mardi')">🔄 Recommencer</button>
+          </div>
+        </div>
+
+        <div class="day-complete-bar">
+          <span style="font-size:0.9rem; color:var(--muted);">Séance du mardi terminée ?</span>
+          <button class="btn btn-success" onclick="completeDay('day-mar', this)">✅ Valider le Mardi</button>
+        </div>
+      </div>
+
+      <div id="panel-mercredi" class="day-panel">
+        <div class="lesson-card">
+          <span class="step-badge">Étape 1 · 4 min — Les 4 réflexes d'un email pro</span>
+          <div class="lesson-grid">
+            <div class="rule-pill">
+              <strong>1. look forward to + V-ing</strong>
+              <code>I look forward to hearing from you.</code><br />
+              <code>Looking forward to meeting you.</code>
+            </div>
+            <div class="rule-pill">
+              <strong>2. suggest + V-ing</strong>
+              <code>I suggest scheduling a call.</code><br />
+              (Jamais <em>suggest to schedule</em>)
+            </div>
+            <div class="rule-pill">
+              <strong>3. despite + Nom / V-ing</strong>
+              <code>Despite the delay...</code><br />
+              <code>Despite being busy...</code> (Jamais <em>despite of</em>)
+            </div>
+            <div class="rule-pill">
+              <strong>4. Préposition + V-ing</strong>
+              <code>Thank you for sending...</code><br />
+              <code>Before leaving the office...</code>
+            </div>
+          </div>
+        </div>
+
+        <div class="sub-block">
+          <span class="step-badge">Étape 2 · 6 min — Quiz Syntaxe d'email</span>
+          <div id="quiz-mercredi"></div>
+          <div class="exo-footer">
+            <span class="exo-score" id="score-mercredi">Score : 0 / 5</span>
+            <button class="btn btn-sm" onclick="renderQuiz('mercredi')">🔄 Recommencer</button>
+          </div>
+        </div>
+
+        <div class="sub-block">
+          <span class="step-badge">Étape 3 · 10 min — Atelier Email Pro</span>
+          <div class="note" style="margin-top:0; margin-bottom:12px;">
+            <strong>Mission :</strong> Écris un court email à un collègue (Alex) pour :<br />
+            1) Dire que tu travailles <em>actuellement</em> sur le rapport mensuel.<br />
+            2) <em>Reporter</em> la réunion de mardi et <em>suggérer</em> jeudi à 10h.<br />
+            3) Demander ses chiffres <em>au plus tard</em> mercredi à 17h.<br />
+            4) Conclure avec <em>look forward to + V-ing</em>.
+          </div>
+          <textarea id="mer-email" placeholder="Hi Alex,&#10;&#10;I am currently..." oninput="saveNotes()"></textarea>
+          <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:8px;">
+            <button class="btn btn-primary btn-sm" onclick="toggleEl('mer-model')">💡 Voir / masquer un modèle corrigé</button>
+            <button class="btn btn-sm" onclick="document.getElementById('mer-email').value=''; saveNotes();">Effacer</button>
+          </div>
+          <div id="mer-model" class="model-answer">
+            <strong>Modèle naturel (B1-B2 pro) :</strong>
+            <p style="margin-bottom:8px;">
+              Hi Alex,<br /><br />
+              I am <span class="hl">currently working</span> on the monthly report, and <span class="hl">despite having</span> a very busy week, everything is on track.
+              However, I need to <span class="hl">put off</span> our Tuesday meeting. I <span class="hl">suggest rescheduling</span> it to Thursday at 10:00 AM.<br />
+              Could you please send me your figures <span class="hl">no later than</span> Wednesday at 5:00 PM?<br /><br />
+              I <span class="hl">look forward to hearing</span> from you.<br />
+              Best regards,<br />
+              [Ton prénom]
+            </p>
+          </div>
+        </div>
+
+        <div class="day-complete-bar">
+          <span style="font-size:0.9rem; color:var(--muted);">Séance du mercredi terminée ?</span>
+          <button class="btn btn-success" onclick="completeDay('day-mer', this)">✅ Valider le Mercredi</button>
+        </div>
+      </div>
+
+      <div id="panel-jeudi" class="day-panel">
+        <div class="sub-block">
+          <span class="step-badge">Étape 1 · 12 min — Écoute &amp; Shadowing (Audio intégré)</span>
+          <p class="section-intro" style="margin-bottom:12px;">
+            Écoute ce message vocal en anglais, puis clique sur <strong>🔊 Répéter</strong> sur chaque phrase pour pratiquer le <em>shadowing</em> à voix haute.
+          </p>
+
+          <div class="audio-bar">
+            <button class="btn btn-primary btn-sm" onclick="playAllShadow()">▶ Écouter tout le message</button>
+            <button class="btn btn-sm" onclick="stopAudio()">⏹ Stop</button>
+            <label style="font-size:0.85rem; font-weight:600; display:flex; align-items:center; gap:6px;">
+              Vitesse :
+              <select id="speech-rate" style="padding:5px 8px; border-radius:8px; border:1px solid #cbd5e1;">
+                <option value="0.8">0.8x (Lent)</option>
+                <option value="0.95" selected>1.0x (Normal)</option>
+                <option value="1.15">1.15x (Rapide)</option>
+              </select>
+            </label>
+            <button class="btn btn-sm" onclick="toggleTranslations()">👁️ Afficher / masquer le français</button>
+          </div>
+
+          <div class="shadow-list" id="shadow-list"></div>
+        </div>
+
+        <div class="sub-block">
+          <span class="step-badge">Étape 2 · 8 min — Quiz Phrasal Verbs de bureau</span>
+          <div id="quiz-jeudi"></div>
+          <div class="exo-footer">
+            <span class="exo-score" id="score-jeudi">Score : 0 / 5</span>
+            <button class="btn btn-sm" onclick="renderQuiz('jeudi')">🔄 Recommencer</button>
+          </div>
+        </div>
+
+        <div class="day-complete-bar">
+          <span style="font-size:0.9rem; color:var(--muted);">Séance du jeudi terminée ?</span>
+          <button class="btn btn-success" onclick="completeDay('day-jeu', this)">✅ Valider le Jeudi</button>
+        </div>
+      </div>
+
+      <div id="panel-vendredi" class="day-panel">
+        <div class="sub-block">
+          <span class="step-badge">Étape 1 · 12 min — Simulation de mini-réunion pro</span>
+          <div id="quiz-vendredi"></div>
+          <div class="exo-footer">
+            <span class="exo-score" id="score-vendredi">Score : 0 / 4</span>
+            <button class="btn btn-sm" onclick="renderQuiz('vendredi')">🔄 Recommencer la simulation</button>
+          </div>
+        </div>
+
+        <div class="sub-block">
+          <span class="step-badge">Étape 2 · 8 min — Révision de tes flashcards « À revoir »</span>
+          <div id="friday-review-list" class="lesson-grid"></div>
+        </div>
+
+        <div class="day-complete-bar">
+          <span style="font-size:0.9rem; color:var(--muted);">Bravo pour ta semaine complète !</span>
+          <button class="btn btn-success" onclick="completeDay('day-ven', this)">✅ Valider le Vendredi</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="qcm-global">
+      <h2>🎲 QCM Global Régénérable (Banque de 48 questions A2 → B2)</h2>
+      <p class="section-intro">
+        Teste ta progression globale à tout moment ! À chaque clic sur <strong>« 🎲 Générer un nouveau QCM »</strong>, une nouvelle série est tirée au sort dans la banque de questions.
+      </p>
+
+      <div class="global-controls">
+        <div class="control-group">
+          <label for="gq-count">Questions :</label>
+          <select id="gq-count" onchange="generateGlobalQuiz()">
+            <option value="10">10 questions (rapide)</option>
+            <option value="15" selected>15 questions (standard)</option>
+            <option value="20">20 questions (complet)</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="gq-filter">Thème :</label>
+          <select id="gq-filter" onchange="generateGlobalQuiz()">
+            <option value="all" selected>Tout mélanger (Global)</option>
+            <option value="Grammaire">Grammaire &amp; Temps</option>
+            <option value="Vocabulaire">Vocabulaire &amp; Faux amis</option>
+            <option value="Syntaxe">Syntaxe &amp; Emails</option>
+            <option value="Phrasal">Phrasal Verbs &amp; Deadlines</option>
+          </select>
+        </div>
+
+        <button class="btn btn-primary" onclick="generateGlobalQuiz()">🎲 Générer un nouveau QCM</button>
+      </div>
+
+      <div class="global-progress-wrap">
+        <div class="global-progress-meta">
+          <span id="gq-progress-label">0 / 15 répondues</span>
+          <span id="gq-bank-info">Banque : 48 questions</span>
+        </div>
+        <div class="bar-bg">
+          <div class="bar-fill" id="gq-progress-bar" style="width: 0%; background: var(--primary);"></div>
+        </div>
+      </div>
+
+      <div id="gq-container"></div>
+
+      <div class="exo-footer" style="margin-top:16px;">
+        <button class="btn btn-success" id="gq-submit-btn" onclick="gradeGlobalQuiz()">✅ Corriger ce QCM</button>
+        <button class="btn" onclick="generateGlobalQuiz()">🎲 Régénérer une nouvelle série</button>
+      </div>
+
+      <div id="gq-summary" class="global-summary">
+        <h3 style="margin-top:0;">Résultat de ton QCM Global</h3>
+        <div class="summary-grid" id="gq-summary-grid"></div>
+        <p id="gq-advice" style="margin:0 0 12px; font-size:0.93rem;"></p>
+        <button class="btn btn-primary btn-sm" onclick="generateGlobalQuiz(true)">🎲 Nouveau QCM (questions différentes)</button>
+      </div>
+
+      <div class="history-bar" id="gq-history">
+        <span>📈 Historique de tes derniers scores :</span>
+        <span id="gq-history-chips">Aucun QCM validé pour le moment.</span>
+      </div>
+    </section>
+
+    <section class="card" id="export-suivi">
+      <h2>📤 Exporter mon historique &amp; Repasser le test de base</h2>
+      <p class="section-intro">
+        Exporte en un clic tout ton suivi (séances cochées, flashcards maîtrisées, historique des QCM, phrases rédigées et scores au retest) pour faire le point et ajuster ton programme.
+      </p>
+
+      <div class="summary-grid" id="live-progress-grid"></div>
+
+      <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-top:12px;">
+        <button class="btn btn-primary" onclick="refreshExportReport(true)">🔄 Mettre à jour l'aperçu</button>
+        <button class="btn btn-success" onclick="copyProgressReport()">📋 Copier mon historique</button>
+        <button class="btn" onclick="downloadProgressReport()">💾 Télécharger en .txt</button>
+        <span class="feedback-inline" id="export-copy-fb">✅ Historique copié !</span>
+      </div>
+
+      <textarea id="export-report-box" class="export-preview" readonly aria-label="Aperçu du bilan d'historique exportable"></textarea>
+
+      <div class="retake-box">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+          <div>
+            <h3 style="margin:0;">🏆 Repasser le test diagnostic de base (18 QCM)</h3>
+            <p class="section-intro" style="margin:4px 0 0;">
+              Quand tu te sens prête, repasse exactement le test initial (score de départ : <strong>7/18 — 39 %</strong>) pour mesurer tes progrès. Ton résultat s'ajoutera automatiquement à l'export !
+            </p>
+          </div>
+          <button class="btn btn-primary" id="btn-toggle-retake" onclick="toggleRetakeTest()">🚀 Lancer le test de base</button>
+        </div>
+
+        <div id="retake-area">
+          <div class="global-progress-wrap" style="margin-top:14px;">
+            <div class="global-progress-meta">
+              <span id="rt-progress-label">0 / 18 répondues</span>
+              <span>Objectif à battre : 7 / 18 (39 %)</span>
+            </div>
+            <div class="bar-bg">
+              <div class="bar-fill" id="rt-progress-bar" style="width: 0%; background: var(--success);"></div>
+            </div>
+          </div>
+
+          <div id="rt-questions-part1"></div>
+
+          <div class="reading-box">
+            <strong>Email pour les questions 16 à 18 — Subject: Update on the Lyon Office Relocation</strong><br /><br />
+            Hi team,<br />
+            Although we originally planned to move into the new office by mid-October, the renovation has run slightly behind schedule due to a delay in electrical inspections. As a result, we will remain at our current location until November 4th. In the meantime, anyone who prefers to work remotely on Fridays may continue to do so without prior approval. Please make sure to pack your personal items no later than October 30th.<br />
+            Best regards,<br />
+            Claire
+          </div>
+
+          <div id="rt-questions-part2"></div>
+
+          <div class="exo-footer" style="margin-top:16px;">
+            <button class="btn btn-success" id="rt-submit-btn" onclick="gradeRetakeTest()">✅ Valider et comparer avec mon score initial</button>
+            <button class="btn" onclick="initRetakeTest()">🔄 Recommencer le test</button>
+          </div>
+
+          <div id="rt-summary" class="global-summary">
+            <h3 style="margin-top:0;">Résultat de ton nouveau test diagnostic</h3>
+            <div class="summary-grid" id="rt-summary-grid"></div>
+            <p id="rt-comparison-msg" style="margin:0 0 10px; font-size:0.95rem; font-weight:600;"></p>
+            <button class="btn btn-success btn-sm" onclick="copyProgressReport()">📋 Copier mon historique mis à jour</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="ressources">
+      <h2>🌐 Sites gratuits pour aller plus loin</h2>
+      <p class="section-intro">
+        Sélection de sites gratuits complémentaires pour varier les supports sur le niveau A2 → B1 professionnel.
+      </p>
+      <div class="resource-grid">
+        <a class="resource-card" href="https://www.bbc.co.uk/learningenglish/english/features/english-at-work" target="_blank" rel="noopener noreferrer">
+          <div>
+            <span class="resource-badge">Écoute &amp; Anglais Pro</span>
+            <h3>BBC Learning English – English at Work</h3>
+            <p>Courtes vidéos sur la vie de bureau (réunions, retards, emails) avec transcription et expressions clés.</p>
+          </div>
+          <span class="resource-cta">Ouvrir le site →</span>
+        </a>
+
+        <a class="resource-card" href="https://learnenglish.britishcouncil.org/business-english" target="_blank" rel="noopener noreferrer">
+          <div>
+            <span class="resource-badge">Emails &amp; Travail</span>
+            <h3>British Council – Business English</h3>
+            <p>Exercices interactifs dédiés aux emails professionnels, podcasts business et vocabulaire d'entreprise.</p>
+          </div>
+          <span class="resource-cta">Ouvrir le site →</span>
+        </a>
+
+        <a class="resource-card" href="https://test-english.com/grammar-points/b1/" target="_blank" rel="noopener noreferrer">
+          <div>
+            <span class="resource-badge">Grammaire &amp; Syntaxe</span>
+            <h3>Test-English (Niveaux A2 &amp; B1)</h3>
+            <p>Quiz interactifs avec explications visuelles sur le Present Simple/Continuous, Past Perfect et gérondifs.</p>
+          </div>
+          <span class="resource-cta">Ouvrir le site →</span>
+        </a>
+
+        <a class="resource-card" href="https://www.perfect-english-grammar.com/grammar-exercises.html" target="_blank" rel="noopener noreferrer">
+          <div>
+            <span class="resource-badge">Drills rapides</span>
+            <h3>Perfect English Grammar</h3>
+            <p>Exercices courts sur chaque règle (<em>Make vs Do</em>, <em>Gerunds &amp; Infinitives</em>, temps verbaux).</p>
+          </div>
+          <span class="resource-cta">Ouvrir le site →</span>
+        </a>
+
+        <a class="resource-card" href="https://learnenglish.britishcouncil.org/vocabulary/b1-b2-vocabulary" target="_blank" rel="noopener noreferrer">
+          <div>
+            <span class="resource-badge">Vocabulaire</span>
+            <h3>British Council – Vocabulaire B1-B2</h3>
+            <p>Fiches thématiques avec mini-jeux pour mémoriser collocations et expressions courantes en contexte.</p>
+          </div>
+          <span class="resource-cta">Ouvrir le site →</span>
+        </a>
+
+        <a class="resource-card" href="https://www.cambridgeenglish.org/learning-english/activities-for-learners/?skill=grammar&level=independent" target="_blank" rel="noopener noreferrer">
+          <div>
+            <span class="resource-badge">Activités 5-10 min</span>
+            <h3>Cambridge English – Free Activities</h3>
+            <p>Micro-exercices de 5 à 10 minutes filtrables par compétence (grammaire, lecture, vocabulaire).</p>
+          </div>
+          <span class="resource-cta">Ouvrir le site →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="card" id="corrige">
+      <h2>📝 Détail corrigé du Quiz initial (27/12/2026)</h2>
+      <details>
+        <summary>Afficher / masquer le détail question par question</summary>
+        <table class="responsive-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Catégorie</th>
+              <th>Niveau</th>
+              <th>Réponse initiale</th>
+              <th>Attendu / Remarque</th>
+              <th>Statut</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="#">Q1</td><td data-label="Catégorie">Grammaire</td><td data-label="Niveau"><span class="tag tag-lvl">A1</span></td><td data-label="Réponse"><code>is going</code></td><td class="full-mobile" data-label="Correction"><code>goes</code> — Habitude (<em>every morning</em>) → Present Simple.</td><td data-label="Statut"><span class="tag tag-ko">❌ À revoir</span></td></tr>
+            <tr><td data-label="#">Q2</td><td data-label="Catégorie">Grammaire</td><td data-label="Niveau"><span class="tag tag-lvl">A2</span></td><td data-label="Réponse"><code>saw</code></td><td class="full-mobile" data-label="Correction">Correct (Past Simple).</td><td data-label="Statut"><span class="tag tag-ok">✅ Acquis</span></td></tr>
+            <tr><td data-label="#">Q3</td><td data-label="Catégorie">Grammaire</td><td data-label="Niveau"><span class="tag tag-lvl">B1</span></td><td data-label="Réponse"><code>have worked</code></td><td class="full-mobile" data-label="Correction">Correct (Present Perfect + <em>since</em>).</td><td data-label="Statut"><span class="tag tag-ok">✅ Acquis</span></td></tr>
+            <tr><td data-label="#">Q4</td><td data-label="Catégorie">Grammaire</td><td data-label="Niveau"><span class="tag tag-lvl">B1</span></td><td data-label="Réponse"><code>had</code></td><td class="full-mobile" data-label="Correction">Correct (2e conditionnel).</td><td data-label="Statut"><span class="tag tag-ok">✅ Acquis</span></td></tr>
+            <tr><td data-label="#">Q5</td><td data-label="Catégorie">Grammaire</td><td data-label="Niveau"><span class="tag tag-lvl">B2</span></td><td data-label="Réponse"><code>has already left</code></td><td class="full-mobile" data-label="Correction"><code>had already left</code> — Action antérieure dans le passé (Past Perfect).</td><td data-label="Statut"><span class="tag tag-ko">❌ À revoir</span></td></tr>
+            <tr><td data-label="#">Q6</td><td data-label="Catégorie">Grammaire</td><td data-label="Niveau"><span class="tag tag-lvl">C1</span></td><td data-label="Réponse"><code>she met</code></td><td class="full-mobile" data-label="Correction"><code>did she meet</code> — Inversion après <em>Not only</em> (non prioritaire).</td><td data-label="Statut"><span class="tag tag-ko">❌ Bonus C1</span></td></tr>
+            <tr><td data-label="#">Q7</td><td data-label="Catégorie">Vocabulaire</td><td data-label="Niveau"><span class="tag tag-lvl">A2</span></td><td data-label="Réponse"><code>make</code></td><td class="full-mobile" data-label="Correction"><code>do</code> — Collocation figée : <em>do someone a favor</em>.</td><td data-label="Statut"><span class="tag tag-ko">❌ À revoir</span></td></tr>
+            <tr><td data-label="#">Q8</td><td data-label="Catégorie">Vocabulaire</td><td data-label="Niveau"><span class="tag tag-lvl">B1</span></td><td data-label="Réponse"><code>actually</code></td><td class="full-mobile" data-label="Correction"><code>currently</code> — Faux ami : <em>actually</em> = « en fait ».</td><td data-label="Statut"><span class="tag tag-ko">❌ À revoir</span></td></tr>
+            <tr><td data-label="#">Q9</td><td data-label="Catégorie">Vocabulaire</td><td data-label="Niveau"><span class="tag tag-lvl">B1</span></td><td data-label="Réponse"><code>put on</code></td><td class="full-mobile" data-label="Correction"><code>put off</code> — <em>put off</em> = reporter ; <em>put on</em> = mettre/enfiler.</td><td data-label="Statut"><span class="tag tag-ko">❌ À revoir</span></td></tr>
+            <tr><td data-label="#">Q10</td><td data-label="Catégorie">Vocabulaire</td><td data-label="Niveau"><span class="tag tag-lvl">B2</span></td><td data-label="Réponse"><code>eventually</code></td><td class="full-mobile" data-label="Correction">Correct (« finalement »).</td><td data-label="Statut"><span class="tag tag-ok">✅ Acquis</span></td></tr>
+            <tr><td data-label="#">Q11</td><td data-label="Catégorie">Vocabulaire</td><td data-label="Niveau"><span class="tag tag-lvl">C1</span></td><td data-label="Réponse"><code>concise</code></td><td class="full-mobile" data-label="Correction"><code>convoluted</code> — Signifie « alambiqué / confus » (non prioritaire).</td><td data-label="Statut"><span class="tag tag-ko">❌ Bonus C1</span></td></tr>
+            <tr><td data-label="#">Q12</td><td data-label="Catégorie">Syntaxe</td><td data-label="Niveau"><span class="tag tag-lvl">A2</span></td><td data-label="Réponse"><code>on / at</code></td><td class="full-mobile" data-label="Correction">Correct (<code>on</code> + jour, <code>at</code> + heure).</td><td data-label="Statut"><span class="tag tag-ok">✅ Acquis</span></td></tr>
+            <tr><td data-label="#">Q13</td><td data-label="Catégorie">Syntaxe</td><td data-label="Niveau"><span class="tag tag-lvl">B1</span></td><td data-label="Réponse"><code>see</code></td><td class="full-mobile" data-label="Correction"><code>seeing</code> — <em>look forward to</em> est toujours suivi de <code>V-ing</code>.</td><td data-label="Statut"><span class="tag tag-ko">❌ À revoir</span></td></tr>
+            <tr><td data-label="#">Q14</td><td data-label="Catégorie">Syntaxe</td><td data-label="Niveau"><span class="tag tag-lvl">B2</span></td><td data-label="Réponse"><code>take</code></td><td class="full-mobile" data-label="Correction"><code>taking</code> — <em>suggest</em> est suivi de <code>V-ing</code>.</td><td data-label="Statut"><span class="tag tag-ko">❌ À revoir</span></td></tr>
+            <tr><td data-label="#">Q15</td><td data-label="Catégorie">Syntaxe</td><td data-label="Niveau"><span class="tag tag-lvl">B2</span></td><td data-label="Réponse"><code>of being</code></td><td class="full-mobile" data-label="Correction"><code>being</code> — <em>despite</em> n'est jamais suivi de <em>of</em> (contrairement à <em>in spite of</em>).</td><td data-label="Statut"><span class="tag tag-ko">❌ À revoir</span></td></tr>
+            <tr><td data-label="#">Q16</td><td data-label="Catégorie">Compréhension</td><td data-label="Niveau"><span class="tag tag-lvl">B1</span></td><td data-label="Réponse">Delay in electrical inspections</td><td class="full-mobile" data-label="Correction">Correct.</td><td data-label="Statut"><span class="tag tag-ok">✅ Acquis</span></td></tr>
+            <tr><td data-label="#">Q17</td><td data-label="Catégorie">Compréhension</td><td data-label="Niveau"><span class="tag tag-lvl">B1</span></td><td data-label="Réponse">Keep doing it without prior approval</td><td class="full-mobile" data-label="Correction">Correct.</td><td data-label="Statut"><span class="tag tag-ok">✅ Acquis</span></td></tr>
+            <tr><td data-label="#">Q18</td><td data-label="Catégorie">Compréhension</td><td data-label="Niveau"><span class="tag tag-lvl">B2</span></td><td data-label="Réponse">After October 30th</td><td class="full-mobile" data-label="Correction"><code>On or before October 30th</code> — <em>no later than</em> = « au plus tard le ».</td><td data-label="Statut"><span class="tag tag-ko">❌ À revoir</span></td></tr>
+          </tbody>
+        </table>
+      </details>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
